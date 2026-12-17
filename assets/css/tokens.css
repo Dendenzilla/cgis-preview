@@ -1,0 +1,29 @@
+/* Source of truth. Palette C — CGIS éditoriale. */
+:root {
+  --font-heading: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Manrope", Arial, sans-serif;
+  --color-background: #f6f2ec;
+  --color-surface: #ffffff;
+  --color-text: #372f30;
+  --color-muted: #615557;
+  --color-accent: #c95321;
+  --color-action: #981f32;
+  --color-on-action: #ffffff;
+  --color-black: #000000;
+  --color-white: #ffffff;
+  --color-border: #e5e4df;
+  --container-width: 1440px;
+  --section-spacing: 120px;
+  --hero-height: 80svh;
+  --hero-overlay: 0.30;
+  --grid-gap: 32px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --button-height: 52px;
+  --transition-fast: 150ms;
+  --transition-normal: 300ms;
+  --page-gutter: clamp(20px, 5vw, 72px);
+  --heading-xl: clamp(3rem, 6vw, 5.5rem);
+  --heading-lg: clamp(2.2rem, 4vw, 3.8rem);
+  --heading-md: clamp(1.7rem, 2.5vw, 2.6rem);
+}

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr"><head><meta http-equiv="Content-Security-Policy" content="form-action 'none'; base-uri 'none'"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Mon bien idéal — CGIS</title>
+<link rel="preload" href="assets/fonts/cormorant-garamond/latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/manrope/latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/tokens.css"><link rel="stylesheet" href="assets/css/fonts.css"><link rel="stylesheet" href="assets/css/base.css"><link rel="stylesheet" href="assets/css/components/header.css"><link rel="stylesheet" href="assets/css/components/property.css"><link rel="stylesheet" href="assets/css/pages/home.css"><link rel="stylesheet" href="assets/css/pages/catalogue.css"><link rel="stylesheet" href="assets/css/pages/detail.css"><link rel="stylesheet" href="assets/css/pages/forms.css"><link rel="stylesheet" href="assets/css/pages/agency.css"><script src="assets/js/site.js" defer></script></head><body data-page="ideal">
+<a class="skip-link" href="#main">Aller au contenu</a>
+<header class="site-header">
+<div class="container header-inner"><a class="brand" href="index.html" aria-label="CGIS — accueil">
+  <img src="assets/images/logo.png" width="200" height="126" alt="CGIS Immobilier">
+</a><button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+<a href="a-vendre.html"  >Nos biens</a>
+<a href="vendre-et-louer.html"  >Vendre &amp; louer</a>
+<a href="agence.html"  >L’agence</a>
+<a href="contact.html"  >Contact</a>
+<a href="mon-bien-ideal.html" aria-current="page" class="button nav-cta">Mon bien idéal</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="container page-intro stack">
+<p class="eyebrow">Recherche personnalisée</p>
+<h1>Mon bien idéal.</h1>
+<p class="lead muted">Confiez-nous vos critères. Nous pourrons vous recontacter lorsqu’un bien correspondra à votre recherche.</p>
+</section>
+<section class="container section" style="padding-top:16px">
+<div class="form-shell">
+<ol class="form-steps" aria-label="Progression">
+  <li aria-current="step">Recherche</li>
+  <li>Préférences</li>
+  <li>Coordonnées</li>
+</ol>
+<form method="post" data-ideal-form novalidate>
+<section data-step="0" class="stack">
+<h2 style="font-size:var(--heading-md)">Quel bien recherchez-vous ?</h2>
+<fieldset><legend>Votre projet</legend>
+<div class="choices">
+<label class="choice"><input type="radio" name="goal" value="buy" checked>Acheter</label>
+<label class="choice"><input type="radio" name="goal" value="rent" >Louer</label>
+</div>
+</fieldset>
+<fieldset><legend>Type de bien (plusieurs choix possibles)</legend>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="types[]" value="Maison" >Maison</label>
+<label class="choice"><input type="checkbox" name="types[]" value="Appartement" >Appartement</label>
+<label class="choice"><input type="checkbox" name="types[]" value="Studio" >Studio</label>
+<label class="choice"><input type="checkbox" name="types[]" value="Terrain" >Terrain</label>
+<label class="choice"><input type="checkbox" name="types[]" value="Garage / Parking" >Garage / Parking</label>
+<label class="choice"><input type="checkbox" name="types[]" value="Commerce / Bureau" >Commerce / Bureau</label>
+</div>
+</fieldset><label class="field">Communes ou codes postaux<input name="city" value="" placeholder="Ex. Uccle, 1050" required></label>
+<div class="field"><label for="budget-number" data-budget-label>Budget maximum (€)</label>
+<div class="range-pair"><input type="range" id="budget-range" aria-label="Budget maximum" min="0" max="1500000" step="5000" value="500000"><input type="number" id="budget-number" name="budget" min="0" max="1500000" value="500000" required>
+</div>
+</div>
+<fieldset><legend>Chambres minimum</legend>
+<div class="choices">
+<label class="choice"><input type="radio" name="beds" value="" checked>Indifférent</label>
+<label class="choice"><input type="radio" name="beds" value="1" >1</label>
+<label class="choice"><input type="radio" name="beds" value="2" >2</label>
+<label class="choice"><input type="radio" name="beds" value="3" >3</label>
+<label class="choice"><input type="radio" name="beds" value="4" >4</label>
+<label class="choice"><input type="radio" name="beds" value="5" >5+</label>
+</div>
+</fieldset>
+</section>
+<section data-step="1" class="stack" hidden>
+<h2 style="font-size:var(--heading-md)">Vos préférences.</h2>
+<div class="field"><label for="area-number">Surface minimum (m², facultatif)</label>
+<div class="range-pair"><input type="range" id="area-range" min="0" max="500" step="1" value="0" aria-label="Surface minimum"><input type="number" id="area-number" name="area" min="0" value="0">
+</div>
+</div>
+<fieldset><legend>Caractéristiques souhaitées</legend>
+<div class="choices">
+<label class="choice"><input type="checkbox" name="features[]" value="Jardin">Jardin</label>
+<label class="choice"><input type="checkbox" name="features[]" value="Terrasse">Terrasse</label>
+<label class="choice"><input type="checkbox" name="features[]" value="Parking">Parking</label>
+<label class="choice"><input type="checkbox" name="features[]" value="Ascenseur">Ascenseur</label>
+<label class="choice"><input type="checkbox" name="features[]" value="Bureau">Bureau</label>
+<label class="choice"><input type="checkbox" name="features[]" value="Proche des transports">Proche des transports</label>
+<label class="choice"><input type="checkbox" name="features[]" value="Bonne performance énergétique">Bonne performance énergétique</label>
+<label class="choice"><input type="checkbox" name="features[]" value="Accessibilité PMR">Accessibilité PMR</label>
+</div>
+</fieldset>
+<fieldset data-condition><legend>État du bien</legend>
+<div class="choices">
+<label class="choice"><input type="radio" name="condition" value="Indifférent" checked>Indifférent</label>
+<label class="choice"><input type="radio" name="condition" value="Prêt à habiter" >Prêt à habiter</label>
+<label class="choice"><input type="radio" name="condition" value="À rafraîchir" >À rafraîchir</label>
+<label class="choice"><input type="radio" name="condition" value="À rénover" >À rénover</label>
+</div>
+</fieldset>
+<fieldset><legend>Délai envisagé</legend>
+<div class="choices">
+<label class="choice"><input type="radio" name="delay" value="Dès que possible" >Dès que possible</label>
+<label class="choice"><input type="radio" name="delay" value="3 mois" >3 mois</label>
+<label class="choice"><input type="radio" name="delay" value="6 mois" >6 mois</label>
+<label class="choice"><input type="radio" name="delay" value="Flexible" checked>Flexible</label>
+</div>
+</fieldset><label class="field">Autres critères<textarea name="notes" rows="3"></textarea></label>
+</section>
+<section data-step="2" class="stack" hidden>
+<h2 style="font-size:var(--heading-md)">Vos coordonnées.</h2>
+<div class="form-grid"><label class="field">Prénom<input name="first" required autocomplete="off"></label><label class="field">Nom<input name="last" required autocomplete="off"></label><label class="field">E-mail<input type="email" name="email" required autocomplete="off"></label><label class="field">Téléphone (facultatif)<input type="tel" name="phone" autocomplete="off"></label>
+</div><label class="choice"><input type="checkbox" name="consent" required>Je souhaite être recontacté dans le cadre de ma recherche.</label>
+</section>
+<div class="form-feedback" role="status" data-feedback>
+</div>
+<div class="form-actions"><button type="button" class="button button--outline" data-prev hidden>Précédent</button><button type="button" class="button" data-next>Continuer</button><button type="submit" class="button" data-submit hidden>Envoyer ma recherche</button>
+</div><noscript>Ce formulaire nécessite JavaScript.</noscript>
+</form>
+</div>
+</section>
+</main><footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div class="stack"><a class="brand" href="index.html" aria-label="CGIS — accueil">
+  <img src="assets/images/logo.png" width="200" height="126" alt="CGIS Immobilier">
+</a><p>Une agence familiale, à vos côtés pour votre projet immobilier.</p>
+</div>
+<nav aria-label="Navigation pied de page"><strong>Votre projet</strong>
+<a href="a-vendre.html">Acheter</a>
+<a href="a-louer.html">Louer</a>
+<a href="mon-bien-ideal.html">Mon bien idéal</a>
+<a href="estimation.html">Estimation gratuite</a>
+</nav>
+<nav aria-label="Agence"><strong>L'agence</strong><a href="agence.html">Notre histoire</a><a href="contact.html">Contact</a>
+</nav>
+</div>
+</div>
+</footer>
+</body></html>
