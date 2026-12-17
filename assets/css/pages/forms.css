@@ -122,7 +122,7 @@
 }
 
 @supports selector(:has(input:checked)) {
-  .choices .choice input {
+  [data-ideal-form] .choice input {
     position:absolute;
     inset:0;
     width:100%;
@@ -131,14 +131,17 @@
     margin:0;
     cursor:pointer;
   }
-  .choices .choice:has(input:checked)::before {
-    content:"✓";
-    position:absolute;
-    right:3px;
-    pointer-events:none;
-    top:1px;
-    font-size:.75rem;
+  @media(forced-colors:active) {
+    [data-ideal-form] .choice:has(input:checked) {
+      outline:2px solid Highlight;
+      border-color:Highlight;
+    }
   }
+}
+
+.contact-layout :is(input,textarea)::placeholder {
+  color:var(--color-muted);
+  opacity:1;
 }
 
 .form-actions {
